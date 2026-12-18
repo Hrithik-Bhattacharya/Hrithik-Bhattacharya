@@ -4,8 +4,9 @@
 ## Currently exploring Machine Learning 🤖 and Full Stack Development 🧩, but I’m always open to trying out new things 🛠️🧠.
 
 ## Looking forward to collaborating with y’all 🚀💬!
-
-<img src= koi/koi.gif align=centre>
+<div align="center" style = "background-color: #1a1a2e;" >
+<img src= koi/koi.gif>
+</div>
 <!--
 **Hrithik-Bhattacharya/Hrithik-Bhattacharya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
